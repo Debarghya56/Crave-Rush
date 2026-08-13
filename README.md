@@ -125,4 +125,4 @@ This project is open source and available for learning purposes.
 
 ---
 
-<p align="center">Built with 💙 and Flutter</p>
+<p align="center">Built by Debarghya</p>
